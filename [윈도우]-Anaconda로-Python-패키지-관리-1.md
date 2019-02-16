@@ -8,7 +8,7 @@
 셋째, 패키지 간의 불필요한 충돌을 예방할 수 있습니다.
 
 
-준비작업: 아나콘다Anaconda 설치
+###준비작업: 아나콘다Anaconda 설치
 
 [Anaconda 홈페이지](https://www.anaconda.com/distribution/#download-section
 )에서 Anaconda 프로그램을 다운로드 합니다. `Python 3.7 version`을 받으시면 좋습니다.
@@ -17,7 +17,7 @@
 다운로드가 완료되면, `Anaconda3-2018.12-Windows-x86_64.exe` 파일을 클릭하여 Python을 설치합니다. 참고로 수시로 프로그램이 업그레이드하기 때문에 파일명은 바뀔 수 있습니다.
 
 
-conda 실행하기
+###conda 실행하기
 
 다시 설치했으면 시작 프로그램에서 `Anaconda Prompt`을 찾아서 실행합니다. 이후 작업은 모두 여기서 실행합니다.
 
