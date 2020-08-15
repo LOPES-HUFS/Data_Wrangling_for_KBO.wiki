@@ -1,14 +1,7 @@
 Welcome to the KBO_Data_Wrangling wiki!
 
-# 코드 사용 예시
+## 요구 사항
 
-우선 필요한 것들을 `import` 합니다.
+이 스크립트는 다음 것들이 컴퓨터에 설치되어 있어야 제대로 작동합니다. 이것 들은 기본적인 설치 방법은 [요구사항 설치방법](https://github.com/LOPES-HUFS/Data_Wrangling_for_KBO/wiki/요구-사항-설치-방법) 문서를 참고하세요.
 
-```
-import pandas as pd
-import json
-import main
-import modifying_data
-```
-
-[2018.08.16(목) 두산 vs. 넥센](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20180816&gameId=20180816WOOB0&section=REVIEW) 경기를 가져와 분석하겠습니다.
+**필요한 것들**: 크롬(Chrome) 브라우져, Python 3.6 이상, 크롬드라이버, selenium, 파이선 패키지(requests, selenium, bs4, configparser, pandas, lxml)
